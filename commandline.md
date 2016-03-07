@@ -21,7 +21,7 @@ Examples:
 
 `$ php aiixtest.php projects/my-project/tests`
 
-The commands run _all tests_ at the paths _in alphabetical order_ (see also...).
+The commands run _all tests_ at the path _in alphabetical order_ (see also...).
 
 ## Run Specific Test(s) ##
 Specify test(s) after the path as filenames _without extension_ (which is always `.php`).

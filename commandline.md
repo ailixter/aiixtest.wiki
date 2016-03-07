@@ -17,9 +17,9 @@ my-tests
 ```
 Examples:
 
-`$ php aiixtets.php my-tests`
+`$ php aiixtest.php my-tests`
 
-`$ php aiixtets.php projects/my-project/tests`
+`$ php aiixtest.php projects/my-project/tests`
 
 The commands run _all tests_ at the paths _in alphabetical order_ (see also...).
 
@@ -36,7 +36,7 @@ runs `test3.php`, `test1.php` and `test2.php` _in that order_.
 
 Switches are provided in short `-X` form, `-X -Y -Z` and `-XYZ` are the same, letter case matters.
 
-To suppress logging the specific testing info:
+To **suppress** logging the specific testing info:
 - `I` – initialization stage output, such as `echo`, `print` and others produce*;
 - `W` – the listing of initialized shared variables if any;
 - `T` – testing stage output (such as `echo`, `print` and others produce)*;
@@ -46,7 +46,7 @@ To suppress logging the specific testing info:
 
 - `H` – to show a short heading for the test (filename only) instead of full.
 
-- `X` – suppress any logging of successful tests, _leaving failed ones only_; a test's output and vars' listing are always suppressed (implies `TV`)*.
+- `X` – suppress any logging of successful tests, _showing failed ones only_; a test's output and vars' listing are always suppressed (implies `TV`)*.
 
 It can be combined with the others above, for example:
 - `XC` – no code listing as well;

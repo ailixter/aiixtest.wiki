@@ -46,11 +46,18 @@ To suppress logging the specific testing info:
 
 - `H` – to show a short heading for the test (filename only) instead of full.
 
-- `X` – suppress any logging of successful tests, _leaving failed ones only_; a test's output is always suppressed (imply `T`)*.
+- `X` – suppress any logging of successful tests, _leaving failed ones only_; a test's output and vars' listing are always suppressed (implies `TV`)*.
 
-It can be combined with the others above:
-- `X`
+It can be combined with the others above, for example:
+- `XC` – no code listing as well;
+- `XCH` - short heading as well.
+
+A special case useful for a brief testing is
+- `XR` – no code, no vars, simple one-line output 
+
+`<filename> FAILED!` 
+
 
 
 ---------------
-* – currently it suppresses error messages as well, be warned.
+`*` – currently it suppresses error messages as well, be warned.

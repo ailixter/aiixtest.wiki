@@ -1,3 +1,9 @@
+**aiixtest** tries to make writing tests really easy. 
+It does not impose specific requirements or format to its test units.
+Each test unit is merely a valid php script containing some operations;
+assigned variables are listed, warnings are printed and return value is analysed
+for a success/failure. Everything is very simple.
+
 Clone https://github.com/ailixter/aiixtest.git, cd to its directory and run demo test suite:
 ```
 $ cd aiixtest

@@ -57,7 +57,9 @@ A special case useful for a brief testing is
 
 `<filename> FAILED!` 
 
-
+- `d` – delete old and do not create new cached results for checking.
+- `i` – overwrite old cached results for checking.
+- `f` – force above switches even if result handling was explicitly specified in a test.
 
 ---------------
 `*` – currently it suppresses error messages as well, be warned.
